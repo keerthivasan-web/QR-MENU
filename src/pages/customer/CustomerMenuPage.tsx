@@ -379,6 +379,18 @@ export const CustomerMenuPage: React.FC = () => {
               })
             )}
           </div>
+
+          {/* Footer with Staff / Admin Access */}
+          <footer className="pt-8 pb-4 text-center text-xs text-charcoal/50 border-t border-cream-400/60 mt-8 space-y-1">
+            <p className="font-semibold text-forest-900">SRK Royal Dining</p>
+            <p className="text-[10px]">Flagship Residency • Anna Nagar, Chennai</p>
+            <button
+              onClick={() => navigate('/login')}
+              className="inline-flex items-center gap-1 mt-2 px-3 py-1 rounded-full bg-cream-100 hover:bg-cream-300 border border-cream-400 text-[11px] font-semibold text-forest-800 transition-colors shadow-xs"
+            >
+              <span>Staff & Admin Portal →</span>
+            </button>
+          </footer>
         </main>
 
         {/* Floating Bottom Cart Bar (Positioned directly above mobile bottom nav) */}
