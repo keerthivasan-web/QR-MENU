@@ -1,0 +1,125 @@
+{
+  "brand": {
+    "name": "QR DINE",
+    "tagline": "Smart Restaurant Ordering",
+    "table": "Table",
+    "guest_session": "Guest Session"
+  },
+  "nav": {
+    "menu": "Menu",
+    "cart": "Cart",
+    "orders": "My Orders",
+    "language": "Language",
+    "search_placeholder": "Search aromatic dishes, biriyanis...",
+    "all": "All Dishes",
+    "veg": "Pure Veg",
+    "non_veg": "Non-Veg",
+    "spicy": "Spicy",
+    "specials": "Specials"
+  },
+  "specials": {
+    "today_special": "TODAY'S SPECIAL",
+    "festival_feast": "FESTIVAL CELEBRATION",
+    "limited_time": "Limited Quantity Special",
+    "available_qty": "Only {{qty}} portions remaining today!",
+    "ends_in": "Ends in"
+  },
+  "item": {
+    "add": "ADD",
+    "added": "ADDED",
+    "customizable": "Customizable",
+    "spicy_mild": "Mild Spiced",
+    "spicy_medium": "Medium Spiced",
+    "spicy_hot": "Fiery Hot",
+    "mins": "mins",
+    "prep_time": "Prep Time",
+    "allergens": "Allergens",
+    "sold_out": "Sold Out Today",
+    "unavailable": "Currently Unavailable"
+  },
+  "customization": {
+    "title": "Customize Your Dish",
+    "required": "Required",
+    "optional": "Optional",
+    "special_instructions": "Special Cooking Instructions",
+    "instructions_placeholder": "e.g., Less spicy, no coriander, extra crispy...",
+    "add_to_cart": "Add to Cart • {{amount}}"
+  },
+  "cart": {
+    "title": "Your Order Tray",
+    "empty_title": "Your tray is empty",
+    "empty_desc": "Browse our delicious menu and add your favorite dishes to begin.",
+    "explore_menu": "Browse Menu",
+    "bill_details": "Bill Summary",
+    "item_total": "Item Total",
+    "taxes": "GST (5%)",
+    "service_charge": "Service Charge",
+    "festival_discount": "Festival Offer Discount",
+    "to_pay": "Total Payable",
+    "proceed_to_pay": "Proceed to Order • {{amount}}",
+    "order_mode": "Order Delivery Mode",
+    "dine_in": "Dine In"
+  },
+  "checkout": {
+    "title": "Confirm & Place Order",
+    "payment_method": "Choose Payment Method",
+    "pay_at_counter": "Pay at Counter (Cash / UPI at desk)",
+    "pay_at_counter_desc": "Enjoy your meal first; pay our captain or cashier after dining.",
+    "pay_online": "Pay Online Now (Instant UPI / Cards)",
+    "pay_online_desc": "Fast checkout with GPay, PhonePe, Paytm, or Credit Card.",
+    "table_confirmation": "Delivering directly to Table {{table}}",
+    "place_order_btn": "Confirm & Place Order",
+    "processing": "Transmitting order to kitchen..."
+  },
+  "order": {
+    "confirmed_title": "Order Placed Successfully!",
+    "order_number": "Order Number",
+    "tracking": "Live Order Tracking",
+    "status_pending": "Order Sent to Kitchen",
+    "status_accepted": "Kitchen Accepted Order",
+    "status_preparing": "Chef is Preparing",
+    "status_ready": "Order Ready to Serve",
+    "status_served": "Served at Table",
+    "status_completed": "Completed",
+    "status_cancelled": "Cancelled",
+    "status_rejected": "Order Declined",
+    "countdown_title": "Order Cancellation Window",
+    "countdown_label": "Cancel available for:",
+    "cancel_btn": "Cancel Order ({{time}} remaining)",
+    "cancel_dialog_title": "Cancel This Order?",
+    "cancel_dialog_desc": "You can cancel within 120 seconds of ordering before our chef begins preparation.",
+    "cancel_reason_label": "Reason for cancellation (optional):",
+    "cancel_reasons": {
+      "changed_mind": "Changed my mind",
+      "ordered_wrong_item": "Ordered wrong dish or quantity",
+      "delay": "Change of plans",
+      "other": "Other reason"
+    },
+    "confirm_cancellation": "Yes, Cancel Order",
+    "keep_order": "Keep My Order",
+    "cancellation_expired": "Cancellation window has ended. Kitchen has started preparation.",
+    "order_history": "Table Session Orders",
+    "no_orders_yet": "No orders placed in this session yet."
+  },
+  "offline": {
+    "badge_offline": "Offline Mode",
+    "badge_syncing": "Synchronizing...",
+    "cached_menu_notice": "Browsing cached offline menu. Order will be queued securely.",
+    "pending_sync_notice": "Order queued locally. Waiting for network connection to send to kitchen.",
+    "reconnected_notice": "Network restored! Synchronizing your queued order..."
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "menu_mgmt": "Menu Management",
+    "categories": "Categories",
+    "dishes": "Dishes",
+    "daily_specials": "Daily Specials",
+    "festivals": "Festival Campaigns",
+    "tables_qr": "Tables & QR Codes",
+    "orders": "Live Orders",
+    "kitchen_display": "Kitchen Display (KDS)",
+    "settings": "Settings",
+    "reports": "Reports & Analytics",
+    "logout": "Sign Out"
+  }
+}

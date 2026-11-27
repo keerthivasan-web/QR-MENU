@@ -1,0 +1,125 @@
+{
+  "brand": {
+    "name": "QR DINE",
+    "tagline": "स्मार्ट रेस्तरां ऑर्डरिंग सिस्टम",
+    "table": "टेबल",
+    "guest_session": "अतिथि सत्र"
+  },
+  "nav": {
+    "menu": "मेनू",
+    "cart": "थाली (कार्ट)",
+    "orders": "मेरे ऑर्डर",
+    "language": "भाषा",
+    "search_placeholder": "स्वादिष्ट व्यंजन, बिरयानी खोजें...",
+    "all": "सभी व्यंजन",
+    "veg": "शुद्ध शाकाहारी",
+    "non_veg": "मांसाहारी",
+    "spicy": "तीखा",
+    "specials": "विशेष व्यंजन"
+  },
+  "specials": {
+    "today_special": "आज का विशेष व्यंजन",
+    "festival_feast": "त्योहार का महाभोज",
+    "limited_time": "सीमित समय का विशेष प्रस्ताव",
+    "available_qty": "आज केवल {{qty}} भाग शेष हैं!",
+    "ends_in": "समाप्त होने में"
+  },
+  "item": {
+    "add": "जोड़ें",
+    "added": "जोड़ा गया",
+    "customizable": "अनुकूलन योग्य",
+    "spicy_mild": "कम तीखा",
+    "spicy_medium": "मध्यम तीखा",
+    "spicy_hot": "अधिक तीखा",
+    "mins": "मिनट",
+    "prep_time": "तैयारी का समय",
+    "allergens": "एलर्जी जानकारी",
+    "sold_out": "आज समाप्त हो गया",
+    "unavailable": "वर्तमान में अनुपलब्ध"
+  },
+  "customization": {
+    "title": "व्यंजन अनुकूलित करें",
+    "required": "अनिवार्य",
+    "optional": "वैकल्पिक",
+    "special_instructions": "रसोई के लिए विशेष निर्देश",
+    "instructions_placeholder": "उदा: कम मिर्च, धनिया न डालें, ज्यादा क्रिस्पी...",
+    "add_to_cart": "थाली में जोड़ें • {{amount}}"
+  },
+  "cart": {
+    "title": "आपकी थाली (कार्ट)",
+    "empty_title": "आपकी थाली खाली है",
+    "empty_desc": "हमारे स्वादिष्ट मेनू से अपने पसंदीदा व्यंजन चुनें।",
+    "explore_menu": "मेनू देखें",
+    "bill_details": "बिल का विवरण",
+    "item_total": "व्यंजनों का कुल",
+    "taxes": "जीएसटी (5%)",
+    "service_charge": "सेवा शुल्क",
+    "festival_discount": "त्योहार विशेष छूट",
+    "to_pay": "कुल देय राशि",
+    "proceed_to_pay": "ऑर्डर करें • {{amount}}",
+    "order_mode": "ऑर्डर मोड",
+    "dine_in": "रेस्तरां में भोजन"
+  },
+  "checkout": {
+    "title": "ऑर्डर की पुष्टि करें",
+    "payment_method": "भुगतान का तरीका चुनें",
+    "pay_at_counter": "काउंटर पर भुगतान (भोजन के बाद)",
+    "pay_at_counter_desc": "पहले भोजन का आनंद लें; भोजन के बाद काउंटर पर नकद या यूपीआई से भुगतान करें।",
+    "pay_online": "अभी ऑनलाइन भुगतान करें (UPI / कार्ड)",
+    "pay_online_desc": "GPay, PhonePe, Paytm या कार्ड से तुरंत भुगतान।",
+    "table_confirmation": "सीधे टेबल नंबर {{table}} पर परोसा जाएगा",
+    "place_order_btn": "ऑर्डर की पुष्टि करें",
+    "processing": "रसोई को भेजा जा रहा है..."
+  },
+  "order": {
+    "confirmed_title": "ऑर्डर सफलतापूर्वक भेजा गया!",
+    "order_number": "ऑर्डर संख्या",
+    "tracking": "लाइव ऑर्डर ट्रैकिंग",
+    "status_pending": "रसोई को भेजा गया",
+    "status_accepted": "ऑर्डर स्वीकार किया गया",
+    "status_preparing": "रसोइया भोजन बना रहा है",
+    "status_ready": "परोसने के लिए तैयार",
+    "status_served": "टेबल पर परोसा गया",
+    "status_completed": "पूर्ण हुआ",
+    "status_cancelled": "रद्द किया गया",
+    "status_rejected": "ऑर्डर अस्वीकृत",
+    "countdown_title": "ऑर्डर रद्द करने की समय सीमा",
+    "countdown_label": "रद्द करने का शेष समय:",
+    "cancel_btn": "ऑर्डर रद्द करें ({{time}} शेष)",
+    "cancel_dialog_title": "क्या आप ऑर्डर रद्द करना चाहते हैं?",
+    "cancel_dialog_desc": "रसोइया द्वारा तैयारी शुरू करने से पहले आप 120 सेकंड के भीतर रद्द कर सकते हैं।",
+    "cancel_reason_label": "रद्द करने का कारण (वैकल्पिक):",
+    "cancel_reasons": {
+      "changed_mind": "विचार बदल गया",
+      "ordered_wrong_item": "गलत व्यंजन या मात्रा चुन ली",
+      "delay": "योजना बदल गई",
+      "other": "अन्य कारण"
+    },
+    "confirm_cancellation": "हाँ, रद्द करें",
+    "keep_order": "नहीं, ऑर्डर रखें",
+    "cancellation_expired": "रद्द करने का समय समाप्त हो गया। रसोई में तैयारी शुरू हो चुकी है।",
+    "order_history": "इस सत्र के पिछले ऑर्डर",
+    "no_orders_yet": "इस सत्र में अभी तक कोई ऑर्डर नहीं दिया गया।"
+  },
+  "offline": {
+    "badge_offline": "ऑफ़लाइन मोड",
+    "badge_syncing": "सिंक हो रहा है...",
+    "cached_menu_notice": "सहेजा गया मेनू देख रहे हैं। ऑर्डर सुरक्षित रूप से रखा जाएगा।",
+    "pending_sync_notice": "ऑर्डर स्थानीय रूप से कतार में है। इंटरनेट लौटने पर रसोई को भेजा जाएगा।",
+    "reconnected_notice": "इंटरनेट पुनः जुड़ गया! ऑर्डर भेजा जा रहा है..."
+  },
+  "admin": {
+    "dashboard": "डैशबोर्ड",
+    "menu_mgmt": "मेनू प्रबंधन",
+    "categories": "श्रेणियाँ",
+    "dishes": "व्यंजन",
+    "daily_specials": "दैनिक विशेष",
+    "festivals": "त्योहार अभियान",
+    "tables_qr": "टेबल एवं क्यूआर कोड",
+    "orders": "लाइव ऑर्डर",
+    "kitchen_display": "रसोई स्क्रीन (KDS)",
+    "settings": "सेटिंग्स",
+    "reports": "रिपोर्ट एवं विश्लेषण",
+    "logout": "लॉग आउट"
+  }
+}
